@@ -1,0 +1,6 @@
+{
+  "name": "ReqLens",
+  "description": "AI-powered requirements analysis platform converting meeting transcripts and audio into traceable functional, non-functional, and compliance requirements, user stories, open questions, and DOCX specifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

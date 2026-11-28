@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+.next/
+coverage/
+data/
+uploads/
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
+*.log
+.env
+.env.local
+.env.*
+!.env.example
